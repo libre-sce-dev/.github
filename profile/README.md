@@ -8,13 +8,24 @@ PS5 consoles.
 |---|---|
 | [sdk](https://github.com/libre-sce-dev/sdk) | The SDK: compiler wrappers, a C library based on FreeBSD's, and tools to make packages |
 | [pacbrew](https://github.com/libre-sce-dev/pacbrew) | Libraries for the SDK, such as SDL3, Mesa (OpenGL and Vulkan), FFmpeg and curl |
+| [gl-triangle](https://github.com/libre-sce-dev/gl-triangle) | An example that draws with OpenGL ES |
+| [vk-triangle](https://github.com/libre-sce-dev/vk-triangle) | An example that draws with Vulkan |
 
 ## Apps
 | Repository | What it is |
 |---|---|
 | [jtplay](https://github.com/libre-sce-dev/jtplay) | A media player for files, UPnP/DLNA servers and SMB shares |
+| [tvhp](https://github.com/libre-sce-dev/tvhp) | A client for the TV server Tvheadend |
 | [sshsrv](https://github.com/libre-sce-dev/sshsrv) | An SSH server with a shell and common Unix tools |
+
+## Games and emulators
+| Repository | What it is |
+|---|---|
 | [dhewm3](https://github.com/libre-sce-dev/dhewm3) | A port of the Doom 3 engine dhewm3 |
+| [yquake2](https://github.com/libre-sce-dev/yquake2) | A port of the Quake II engine Yamagi Quake II |
+| [supertux](https://github.com/libre-sce-dev/supertux) | A port of the platform game SuperTux |
+| [flycast](https://github.com/libre-sce-dev/flycast) | A port of Flycast, an emulator of the Sega Dreamcast |
+| [ppsspp](https://github.com/libre-sce-dev/ppsspp) | A port of PPSSPP, an emulator of the PSP |
 
 ## Getting started
 The [releases of pacbrew](https://github.com/libre-sce-dev/pacbrew/releases) have
