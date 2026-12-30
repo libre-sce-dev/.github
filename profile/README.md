@@ -23,6 +23,7 @@ PS5 consoles.
 |---|---|
 | [dhewm3](https://github.com/libre-sce-dev/dhewm3) | A port of the Doom 3 engine dhewm3 |
 | [yquake2](https://github.com/libre-sce-dev/yquake2) | A port of the Quake II engine Yamagi Quake II |
+| [eduke32](https://github.com/libre-sce-dev/eduke32) | A port of the Duke Nukem 3D engine EDuke32 |
 | [supertux](https://github.com/libre-sce-dev/supertux) | A port of the platform game SuperTux |
 | [flycast](https://github.com/libre-sce-dev/flycast) | A port of Flycast, an emulator of the Sega Dreamcast |
 | [ppsspp](https://github.com/libre-sce-dev/ppsspp) | A port of PPSSPP, an emulator of the PSP |
