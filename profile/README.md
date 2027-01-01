@@ -7,7 +7,7 @@ PS5 consoles.
 | Repository | What it is |
 |---|---|
 | [sdk](https://github.com/libre-sce-dev/sdk) | The SDK: compiler wrappers, a C library based on FreeBSD's, and tools to make packages |
-| [pacbrew](https://github.com/libre-sce-dev/pacbrew) | Libraries for the SDK, such as SDL3, Mesa (OpenGL and Vulkan), FFmpeg and curl |
+| [packages-sdk](https://github.com/LibreSCE/packages-sdk) | Libraries for the SDK, such as SDL3, Mesa (OpenGL and Vulkan), FFmpeg and curl |
 | [gl-triangle](https://github.com/libre-sce-dev/gl-triangle) | An example that draws with OpenGL ES |
 | [vk-triangle](https://github.com/libre-sce-dev/vk-triangle) | An example that draws with Vulkan |
 
@@ -29,12 +29,11 @@ PS5 consoles.
 | [ppsspp](https://github.com/libre-sce-dev/ppsspp) | A port of PPSSPP, an emulator of the PSP |
 
 ## Getting started
-The [releases of pacbrew](https://github.com/libre-sce-dev/pacbrew/releases) have
-the SDK together with all libraries, in one file for each console. With Clang, LLD
-and LLVM 21 installed, this builds the first sample for the PS5:
+The SDK and its libraries are in a pacman repository, see
+[packages-sdk](https://github.com/LibreSCE/packages-sdk#installing) for how to add it. With
+Clang, LLD and LLVM 21 installed, this builds the first sample for the PS5:
 ```sh
-wget https://github.com/libre-sce-dev/pacbrew/releases/latest/download/ps5-dev.tar.gz
-sudo tar xf ps5-dev.tar.gz -C /
+sudo pacman -Sy libre-sce-sdk
 
 export LIBRE_SCE_SDK=/opt/libre-sce-sdk
 cp -r $LIBRE_SCE_SDK/samples/hello_world .
